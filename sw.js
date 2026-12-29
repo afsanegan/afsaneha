@@ -1,4 +1,4 @@
-const VERSION = "afsaneha-v5";
+const VERSION = "afsaneha-v6";
 const SHELL = [
   "./",
   "./index.html",
