@@ -1,4 +1,4 @@
-const VERSION = "afsaneha-v4";
+const VERSION = "afsaneha-v5";
 const SHELL = [
   "./",
   "./index.html",
@@ -10,6 +10,7 @@ const SHELL = [
   "./manifest.webmanifest",
   "./config.json",
   "./assets/css/style.css",
+  "./assets/fonts/Vazirmatn-VF.woff2",
   "./assets/js/i18n.js",
   "./assets/js/md.js",
   "./assets/js/app.js",
@@ -25,6 +26,7 @@ const SHELL = [
   "./assets/js/nav.js",
   "./assets/data/legends.json",
   "./assets/data/provinces.json",
+  "./assets/data/iran-provinces.geojson",
   "./assets/img/favicon.png",
   "./assets/img/logo-amber.png",
   "./assets/img/logo-purple.png"
