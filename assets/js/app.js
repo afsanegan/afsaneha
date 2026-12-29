@@ -73,7 +73,7 @@ function updateLogo(){ const th=getTheme(); document.querySelectorAll("img.logo,
 
 function initToggles(){
   setTheme(getTheme());
-  document.getElementById("themeBtn").addEventListener("click",()=>{ setTheme(getTheme()==="dark"?"light":"dark"); updateLogo(); buildMap({lang}); });
+  document.getElementById("themeBtn").addEventListener("click",()=>{ setTheme(getTheme()==="dark"?"light":"dark"); updateLogo(); });
   document.getElementById("langBtn").addEventListener("click",()=>{ lang=lang==="fa"?"en":"fa"; setLang(lang); applyStrings(); });
   ["searchBox","filterProvince","filterCreature"].forEach(id=>document.getElementById(id).addEventListener("input",render));
   document.querySelectorAll("#sortSeg button").forEach(b=>b.addEventListener("click",()=>{ sort=b.dataset.sort; localStorage.setItem("afsaneha_sort",sort); paintSort(); render(); }));
